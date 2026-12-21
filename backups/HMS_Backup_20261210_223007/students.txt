@@ -1,0 +1,3 @@
+01|Abubaker|012345678910|Ali Riaz|SE
+02|Sajjad Amjad|03210104456|Muhammad Amjad|HND
+03|Zohan|03070505026|Muhammad|CS
